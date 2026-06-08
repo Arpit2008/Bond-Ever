@@ -1,0 +1,6 @@
+{
+  "name": "Referral Shop",
+  "description": "An eCommerce platform featuring single-level affiliate tracking, manual UPI verification, wallet earnings, and complete user/admin management.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
